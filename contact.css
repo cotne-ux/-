@@ -212,6 +212,16 @@ main .contact-image img {
   -o-object-fit: cover;
      object-fit: cover;
 }
+main .contact button{
+  margin-top: 16px;
+            width: 300px;
+            height: 42px;
+            border: none;
+             background: #e6897c;
+            color: #fff;
+            font-size: 14px;
+            cursor: pointer;
+}
 
 @media (max-width: 768px) {
   .footer-content {
