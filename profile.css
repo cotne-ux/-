@@ -110,7 +110,6 @@ nav a.active {
   max-width: 420px;
   margin: 0 auto;
 }
-
 .sign-in h1 {
   color: #242424;
   font-family: Georgia, "Times New Roman", serif;
@@ -118,28 +117,24 @@ nav a.active {
   font-weight: 500;
   text-align: center;
 }
-
-.sign-in-intro {
+.sign-in .sign-in-intro {
   margin: 10px 0 30px;
   color: #777;
   font-size: 14px;
   text-align: center;
 }
-
 .sign-in form {
   display: flex;
   flex-direction: column;
 }
-
 .sign-in form > label,
 .sign-in form .password-label label {
   margin-bottom: 8px;
   color: #333;
   font-size: 14px;
 }
-
-.sign-in input[type="email"],
-.sign-in input[type="password"] {
+.sign-in input[type=email],
+.sign-in input[type=password] {
   width: 100%;
   height: 48px;
   margin-bottom: 20px;
@@ -150,27 +145,23 @@ nav a.active {
   color: #222;
   font: inherit;
 }
-
 .sign-in input:focus {
   outline: 2px solid rgba(230, 137, 124, 0.35);
   border-color: #e6897c;
 }
-
-.password-label {
+.sign-in .password-label {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
 }
-
-.password-label a,
-.sign-up-prompt a {
+.sign-in .password-label a,
+.sign-in .sign-up-prompt a {
   color: #a95248;
   font-size: 13px;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
-
-.remember-me {
+.sign-in .remember-me {
   display: flex;
   align-items: center;
   gap: 9px;
@@ -179,12 +170,10 @@ nav a.active {
   font-size: 13px;
   cursor: pointer;
 }
-
-.remember-me input {
+.sign-in .remember-me input {
   accent-color: #e6897c;
 }
-
-.sign-in-submit {
+.sign-in .sign-in-submit {
   width: 100%;
   height: 48px;
   border: 0;
@@ -194,12 +183,10 @@ nav a.active {
   font-size: 14px;
   cursor: pointer;
 }
-
-.sign-in-submit:hover {
+.sign-in .sign-in-submit:hover {
   background: #d9776b;
 }
-
-.sign-up-prompt {
+.sign-in .sign-up-prompt {
   margin-top: 24px;
   color: #666;
   font-size: 13px;
@@ -276,83 +263,26 @@ footer {
 }
 
 @media screen and (max-width: 1005px) {
-  header nav {
-    margin-left: 20px;
+  .profile-main {
+    margin: 0;
   }
-
   .footer-content {
     flex-direction: column;
     align-items: center;
     gap: 24px;
   }
-
   .footer-links {
     width: 100%;
     justify-content: center;
     gap: 64px;
   }
-
   .footer-links nav {
     align-items: center;
   }
 }
-
-@media screen and (max-width: 640px) {
-  header {
-    flex-wrap: wrap;
-    gap: 10px;
-  }
-
-  header nav {
-    order: 3;
-    width: 100%;
-    margin: 0;
-  }
-
-  header nav ul {
-    justify-content: space-between;
-    gap: 8px;
-  }
-}
-
 @media screen and (max-width: 480px) {
-  header {
-    height: auto;
-    min-height: 76px;
-    padding: 10px 16px;
-  }
-
-  header nav a {
-    font-size: 11px;
-  }
-
   .profile-main {
     min-height: 460px;
     padding: 40px 22px;
-  }
-
-  footer {
-    min-height: auto;
-  }
-
-  .footer-content {
-    min-height: auto;
-    padding: 28px 16px;
-  }
-
-  .footer-links {
-    gap: 16px;
-  }
-
-  .footer-links nav {
-    gap: 10px;
-  }
-
-  .footer-links a {
-    font-size: 12px;
-  }
-
-  .footer-info {
-    width: 100%;
   }
 }/*# sourceMappingURL=profile.css.map */
