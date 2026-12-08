@@ -128,14 +128,14 @@ nav a.active {
 .sign-in h1 {
   color: #242424;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 14px;
+  font-size: 24px;
   font-weight: 500;
   text-align: center;
 }
 .sign-in .sign-in-intro {
   margin: 10px 0 30px;
   color: #777;
-  font-size: 14px;
+  font-size: 20px;
   text-align: center;
 }
 .sign-in form {
